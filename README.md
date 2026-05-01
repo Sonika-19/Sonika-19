@@ -35,7 +35,7 @@ My work focuses on taking **advanced AI/ML concepts** and turning them into **pr
 
 * 🎓 B.Tech CSE @ PES University (CGPA: 8.79)  
 * 🔬 Research Intern @ CCNCS (AI Security & VLM Systems)  
-* 📄 Published: CrossGuard-VLM (ICCCMLA 2025, Germany)  
+* 📄 Accepted & Presented: CrossGuard-VLM (ICCCMLA 2025, Germany)  
 * 💡 Interests: Backend Engineering, Distributed Systems, AI/ML, Big Data  
 
 ---
